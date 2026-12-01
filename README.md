@@ -28,8 +28,7 @@ The canonical notebook is `notebooks/ibge_municipal_gdp_pipeline.ipynb`.
 - Recreates working directories and the DuckDB database.
 - Includes data validation, SQL analysis, visualizations, automated assertions, and SHA-256 source manifests.
 
-**Kaggle publication:** pending final upload and independent execution. Add the public Kaggle URL here after validation.
-
+**Kaggle publication:** Kaggle notebook: "IBGE Municipal GDP Data Pipeline & Quality Monitor (2002–2023)" (https://www.kaggle.com/code/klaytonsilva/ibge-municipal-gdp-data-pipeline-quality-monitor) — publicly published. Independent end-to-end execution on Kaggle is pending verification.
 ## Data source
 
 IBGE — PIB dos Municípios: https://ftp.ibge.gov.br/Pib_Municipios/2022_2023/base/
