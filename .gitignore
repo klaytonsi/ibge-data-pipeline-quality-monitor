@@ -1,18 +1,16 @@
 # Python / Python
 __pycache__/
 *.py[cod]
-*.pyo
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .venv/
 venv/
-env/
 
 # Jupyter / Jupyter
 .ipynb_checkpoints/
 
-# Secrets and local configuration / Segredos e configuração local
+# Secrets / Segredos
 .env
 .env.*
 !.env.example
@@ -22,11 +20,13 @@ secrets/
 
 # Data and generated artifacts / Dados e artefatos gerados
 data/raw/**
-data/processed/**
 data/interim/**
+data/processed/**
 !data/raw/.gitkeep
-!data/processed/.gitkeep
 !data/interim/.gitkeep
+!data/processed/.gitkeep
+reports/*
+!reports/.gitkeep
 *.duckdb
 *.db
 *.sqlite
@@ -37,11 +37,6 @@ data/interim/**
 *.xlsx
 *.xls
 *.zip
-*.7z
-*.tar
-*.gz
-
-# Logs and OS files / Logs e arquivos do sistema
 *.log
 .DS_Store
 Thumbs.db

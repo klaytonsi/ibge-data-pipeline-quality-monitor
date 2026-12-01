@@ -1,8 +1,5 @@
-# Core dependencies / Dependências principais
 pandas>=2.2,<4.0
 duckdb>=1.1,<2.0
 requests>=2.32,<3.0
-matplotlib>=3.9,<4.0
-
-# Development and tests / Desenvolvimento e testes
+matplotlib>=3.8,<4.0
 pytest>=8.3,<10.0
